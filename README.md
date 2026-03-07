@@ -31,6 +31,7 @@ J'ai voulu construire ce mini-projet pour trois raisons :
 ---
 
 ## Catégories IMC
+
    | IMC | Catégorie |
    |-----|-----------|
    | < 18.5 | Insuffisance pondérale |
